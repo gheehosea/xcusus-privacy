@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xcusus — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0A0A0F;
+    --surface: #14141F;
+    --surface-elevated: #1E1E2E;
+    --border: #2A2A3A;
+    --text-primary: #F0F0F5;
+    --text-secondary: #8888A0;
+    --text-tertiary: #555570;
+    --accent: #FF6B35;
+    --accent-light: #FF8A5C;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 60px 24px 100px;
+  }
+
+  .logo-bar {
+    text-align: center;
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo-bar .app-name {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+
+  .logo-bar .tagline {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-top: 4px;
+  }
+
+  .doc-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+  }
+
+  .doc-meta {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 48px;
+  }
+
+  .doc-meta span {
+    color: var(--accent);
+  }
+
+  h1 {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-top: 56px;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+  }
+
+  h2 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--accent-light);
+    margin-top: 32px;
+    margin-bottom: 12px;
+  }
+
+  p {
+    color: var(--text-primary);
+    margin-bottom: 16px;
+  }
+
+  ul {
+    list-style: none;
+    margin-bottom: 16px;
+    padding-left: 0;
+  }
+
+  ul li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    color: var(--text-primary);
+  }
+
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  ol {
+    padding-left: 20px;
+    margin-bottom: 16px;
+  }
+
+  ol li {
+    margin-bottom: 10px;
+    color: var(--text-primary);
+  }
+
+  strong {
+    color: var(--text-primary);
+    font-weight: 700;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: var(--accent-light);
+    text-decoration: underline;
+  }
+
+  .info-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+
+  .info-card p {
+    margin-bottom: 8px;
+  }
+
+  .info-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14px;
+  }
+
+  thead th {
+    background: var(--surface);
+    color: var(--accent);
+    font-weight: 700;
+    text-align: left;
+    padding: 12px 16px;
+    border-bottom: 2px solid var(--accent);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  tbody td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-primary);
+    vertical-align: top;
+  }
+
+  tbody tr:hover {
+    background: var(--surface);
+  }
+
+  .toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-bottom: 48px;
+  }
+
+  .toc-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+  }
+
+  .toc a {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 14px;
+    padding: 4px 0;
+    transition: color 0.2s;
+  }
+
+  .toc a:hover {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .toc .sub {
+    padding-left: 20px;
+    font-size: 13px;
+  }
+
+  .footer {
+    margin-top: 64px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-tertiary);
+    font-size: 13px;
+  }
+
+  .footer .accent {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 48px 0;
+  }
+
+  @media (max-width: 600px) {
+    .container { padding: 40px 16px 60px; }
+    .doc-title { font-size: 28px; }
+    h1 { font-size: 20px; }
+    table { font-size: 13px; }
+    thead th, tbody td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="logo-bar">
+    <div class="app-name">Xcusus</div>
+    <div class="tagline">No More Excuses.</div>
+  </div>
+
+  <div class="doc-title">Privacy Policy</div>
+  <div class="doc-meta">Version 1.0 &nbsp;|&nbsp; <span>April 2026</span> &nbsp;|&nbsp; Personal Accountability Coach</div>
+
+  <div class="toc">
+    <div class="toc-title">Contents</div>
+    <a href="#s1">1. Introduction</a>
+    <a href="#s2">2. Who We Are</a>
+    <a href="#s3">3. What Information We Collect</a>
+    <a href="#s4">4. How We Use Your Information</a>
+    <a href="#s5">5. AI Processing and Third-Party Services</a>
+    <a href="#s6">6. How We Protect Your Information</a>
+    <a href="#s7">7. Data Retention and Deletion</a>
+    <a href="#s8">8. Sharing and Disclosure of Personal Information</a>
+    <a href="#s9">9. Overseas Disclosure of Personal Information</a>
+    <a href="#s10">10. Your Rights</a>
+    <a href="#s11">11. Children's Privacy</a>
+    <a href="#s12">12. Cookies and Tracking Technologies</a>
+    <a href="#s13">13. Changes to This Policy</a>
+    <a href="#s14">14. Your Acceptance of These Terms</a>
+    <a href="#s15">15. Definitions</a>
+    <a href="#s16">16. Bibliography</a>
+  </div>
+
+  <h1 id="s1">1. Introduction</h1>
+  <p>This Privacy Policy explains how Xcusus ("we", "our", "us") collects, uses, stores, discloses, and protects the personal information of users ("you", "your") of the Xcusus mobile application ("the App") and related services.</p>
+  <p>Xcusus is a personal accountability coaching app that uses artificial intelligence to help users build consistent habits, track goals, and reflect on daily progress. We take your privacy seriously and are committed to handling your personal information in accordance with Australian law.</p>
+  <p>This policy applies to all personal information collected through the App, our website, and any related services we provide. By using Xcusus, you agree to the collection and use of your information as described in this policy.</p>
+
+  <h1 id="s2">2. Who We Are</h1>
+  <p>Xcusus is operated by George Hosea as a sole trader under Australian law. We are bound by the Privacy Act 1988 (Cth), including the Australian Privacy Principles (APPs).</p>
+  <p>If you have any questions about this policy or how we handle your personal information, you can contact us at:</p>
+  <div class="info-card">
+    <p><strong>Email:</strong> gheehoseaa@gmail.com</p>
+  </div>
+  <p>We do not currently have a dedicated privacy officer. The business owner is responsible for privacy compliance until a dedicated role is appointed.</p>
+
+  <h1 id="s3">3. What Information We Collect</h1>
+
+  <h2>3.1 Information You Provide</h2>
+  <p>When you create an account and use Xcusus, you may provide us with the following personal information:</p>
+  <ul>
+    <li><strong>Account information</strong> — your name, email address, and password.</li>
+    <li><strong>Profile information</strong> — your display name, profile photo (optional), and timezone.</li>
+    <li><strong>Goals and tracking data</strong> — the daily goals you create, your completion records, and streak data.</li>
+    <li><strong>AI conversation data</strong> — messages you send during evening reflections and coaching conversations with the AI Coach (premium feature).</li>
+    <li><strong>Mood and wellbeing data</strong> — mood check-in responses and stress indicators used to adapt the app experience.</li>
+    <li><strong>Payment information</strong> — subscription details processed through Apple's App Store. We do not directly collect or store your credit card or payment card details.</li>
+  </ul>
+
+  <h2>3.2 Information Collected Automatically</h2>
+  <p>When you use the App, we may automatically collect:</p>
+  <ul>
+    <li><strong>Device information</strong> — device model, operating system version, unique device identifiers, and app version.</li>
+    <li><strong>Usage data</strong> — features used, session duration, screens viewed, and interaction patterns.</li>
+    <li><strong>Push notification tokens</strong> — identifiers used to send you reminders and notifications.</li>
+    <li><strong>Crash and performance data</strong> — error logs and performance metrics to help us fix bugs and improve the App.</li>
+  </ul>
+
+  <h2>3.3 Information We Do Not Collect</h2>
+  <p>We do not collect sensitive information as defined under the Privacy Act 1988, including health information, religious beliefs, sexual orientation, criminal records, or biometric data. While the App relates to personal habits and accountability, we do not collect medical or clinical health data.</p>
+  <p>We do not collect precise GPS location data. We may use your general timezone for scheduling features such as streak resets and notification timing.</p>
+
+  <h1 id="s4">4. How We Use Your Information</h1>
+  <p>We collect and use your personal information only for purposes directly related to providing and improving the Xcusus service.</p>
+
+  <h2>4.1 To Provide the App and Its Features</h2>
+  <ul>
+    <li>Managing your account, authenticating your identity, and maintaining your subscription.</li>
+    <li>Tracking your daily goals, streaks, and accountability score.</li>
+    <li>Powering the AI Coach, evening reflections, weekly summaries, and excuse pattern detection (premium features).</li>
+    <li>Adapting the app experience based on your mood and stress levels (mood-adaptive UX).</li>
+  </ul>
+
+  <h2>4.2 To Improve and Develop the App</h2>
+  <ul>
+    <li>Analysing usage patterns to understand how features are used and where improvements are needed.</li>
+    <li>Identifying and fixing bugs, crashes, and performance issues.</li>
+    <li>Developing new features based on aggregated, de-identified user behaviour.</li>
+  </ul>
+
+  <h2>4.3 To Communicate With You</h2>
+  <ul>
+    <li>Sending push notifications for daily reminders, streak alerts, and coaching prompts.</li>
+    <li>Sending account-related emails such as subscription confirmations, password resets, and service updates.</li>
+    <li>We will not send you marketing emails without your explicit opt-in consent.</li>
+  </ul>
+
+  <h2>4.4 To Comply With the Law</h2>
+  <ul>
+    <li>Meeting legal obligations under Australian law, including the Privacy Act 1988.</li>
+    <li>Responding to lawful requests from regulatory authorities or law enforcement where required.</li>
+  </ul>
+
+  <h1 id="s5">5. AI Processing and Third-Party Services</h1>
+  <p>Xcusus uses artificial intelligence to power its coaching features. This section explains how your data interacts with AI systems and third-party services.</p>
+
+  <h2>5.1 How the AI Coach Works</h2>
+  <p>The Xcusus AI Coach is powered by Anthropic's Claude API, a third-party large language model service operated by Anthropic, PBC (based in the United States). When you use premium features such as evening reflections, coaching conversations, or weekly summaries, the following happens:</p>
+  <ol>
+    <li><strong>Your message is sent to our server.</strong> The App transmits your conversation input to the Xcusus backend.</li>
+    <li><strong>We send a request to Anthropic's Claude API.</strong> Your message, along with relevant context (such as your goals, recent streaks, and mood), is included in an API request to generate a coaching response.</li>
+    <li><strong>The AI generates a response.</strong> Anthropic's model processes the request and returns a coaching response to our server.</li>
+    <li><strong>The response is delivered to you.</strong> The App displays the AI Coach's response in your conversation.</li>
+  </ol>
+
+  <h2>5.2 What Data Is Sent to Anthropic</h2>
+  <p>When you interact with the AI Coach, the following data may be included in the API request:</p>
+  <ul>
+    <li>Your conversation messages (what you type during reflections and coaching)</li>
+    <li>Your current goals and recent completion data</li>
+    <li>Your current mood indicator</li>
+    <li>Your streak count and accountability score</li>
+  </ul>
+  <p>We do not send your full name, email address, payment information, or device identifiers to Anthropic. Conversations are sent with an anonymised user ID only.</p>
+
+  <h2>5.3 Anthropic's Data Handling</h2>
+  <p>Under our API agreement with Anthropic, the following applies:</p>
+  <ul>
+    <li><strong>No model training.</strong> Anthropic does not use data submitted via its API to train or improve its models.</li>
+    <li><strong>Data retention.</strong> Anthropic may temporarily retain API inputs and outputs for trust and safety purposes (such as detecting abuse), in accordance with their data retention policy.</li>
+    <li><strong>Data location.</strong> Anthropic's servers are located in the United States. By using the AI Coach features, your conversation data is transferred to and processed in the United States. See Section 9 for more details on overseas transfers.</li>
+  </ul>
+
+  <h2>5.4 Other Third-Party Services</h2>
+  <p>In addition to Anthropic, Xcusus may use the following third-party services:</p>
+  <table>
+    <thead>
+      <tr><th>Service</th><th>Provider</th><th>Purpose</th><th>Data Shared</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>App Store Payments</td><td>Apple Inc. (USA)</td><td>Subscription billing and management</td><td>Payment handled entirely by Apple. We receive subscription status only.</td></tr>
+      <tr><td>Authentication</td><td>Firebase Auth (Google, USA)</td><td>Account creation and sign-in</td><td>Email address, authentication tokens.</td></tr>
+      <tr><td>Analytics</td><td>Firebase Analytics (Google, USA)</td><td>App usage analytics and crash reporting</td><td>De-identified usage data, device info, crash logs.</td></tr>
+      <tr><td>Push Notifications</td><td>Apple Push Notification Service (USA)</td><td>Sending reminders and alerts</td><td>Device push token, notification content.</td></tr>
+      <tr><td>Cloud Database</td><td>Firebase / Google Cloud (USA)</td><td>Storing user data securely</td><td>Account data, goals, streaks, conversation history.</td></tr>
+    </tbody>
+  </table>
+  <p>Each third-party provider operates under its own privacy policy and data handling practices. We only share the minimum data necessary for each service to function.</p>
+
+  <h2>5.5 Automated Decision-Making</h2>
+  <p>Xcusus uses automated processes to generate personalised coaching responses, detect excuse patterns, calculate accountability scores, and adapt the app's tone based on your mood. These automated features are designed to support your personal development and do not make decisions that have legal or similarly significant effects on you.</p>
+  <p>In compliance with the Privacy and Other Legislation Amendment Act 2024, we disclose that automated processes are used to generate content and insights within the App. You can contact us at any time to request information about how these automated features work.</p>
+
+  <h1 id="s6">6. How We Protect Your Information</h1>
+  <p>We take reasonable steps to protect your personal information from misuse, interference, loss, and from unauthorised access, modification, or disclosure.</p>
+
+  <h2>6.1 Technical Safeguards</h2>
+  <ul>
+    <li><strong>Encryption in transit.</strong> All data exchanged between the App and our servers is encrypted using TLS (Transport Layer Security).</li>
+    <li><strong>Encryption at rest.</strong> Personal information stored in our cloud database is encrypted at rest using industry-standard encryption.</li>
+    <li><strong>Access controls.</strong> Access to user data is restricted to authorised personnel only, based on role and business need.</li>
+    <li><strong>Authentication security.</strong> User passwords are hashed and never stored in plain text. We support multi-factor authentication where available.</li>
+  </ul>
+
+  <h2>6.2 Operational Safeguards</h2>
+  <ul>
+    <li>Regular security reviews of our infrastructure and third-party integrations.</li>
+    <li>Team members with access to user data are trained on their privacy and confidentiality obligations.</li>
+    <li>We monitor systems for unusual activity and potential security incidents.</li>
+  </ul>
+
+  <h2>6.3 Data Breach Response</h2>
+  <p>In the event of a data breach that is likely to result in serious harm to affected individuals, we will:</p>
+  <ol>
+    <li>Contain the breach and assess the scope of the incident.</li>
+    <li>Notify the Office of the Australian Information Commissioner (OAIC) as required under the Notifiable Data Breaches (NDB) scheme.</li>
+    <li>Notify affected individuals as soon as practicable, including details of the breach and recommended steps they can take.</li>
+    <li>Conduct a post-incident review to prevent recurrence.</li>
+  </ol>
+
+  <h1 id="s7">7. Data Retention and Deletion</h1>
+
+  <h2>7.1 How Long We Keep Your Data</h2>
+  <p>We retain your personal information only for as long as necessary to provide our services and fulfil the purposes described in this policy.</p>
+  <table>
+    <thead>
+      <tr><th>Data Type</th><th>Retention Period</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Account information</td><td>Retained while your account is active. Deleted within 90 days of account deletion.</td></tr>
+      <tr><td>Goals, streaks, and tracking data</td><td>Retained while your account is active. Deleted within 90 days of account deletion.</td></tr>
+      <tr><td>AI conversation history</td><td>Retained for up to 12 months. Older conversations are automatically deleted.</td></tr>
+      <tr><td>Mood and wellbeing data</td><td>Retained for up to 12 months. Automatically deleted after this period.</td></tr>
+      <tr><td>Usage and analytics data</td><td>De-identified and retained for up to 24 months for product improvement.</td></tr>
+      <tr><td>Payment records</td><td>Retained as required by Australian tax law (up to 7 years).</td></tr>
+      <tr><td>Crash and error logs</td><td>Retained for up to 90 days.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>7.2 Account Deletion</h2>
+  <p>You can request deletion of your account and personal data at any time by contacting us at gheehoseaa@gmail.com or through the account settings in the App. When you delete your account:</p>
+  <ul>
+    <li>Your profile, goals, streaks, conversation history, and mood data will be permanently deleted within 90 days.</li>
+    <li>De-identified, aggregated data that cannot be linked back to you may be retained for analytics purposes.</li>
+    <li>Financial records required by law will be retained for the legally mandated period.</li>
+  </ul>
+
+  <h2>7.3 Secure Disposal</h2>
+  <p>When personal information is no longer required, we ensure it is securely destroyed or de-identified. Digital records are permanently deleted using industry-standard data erasure methods.</p>
+
+  <h1 id="s8">8. Sharing and Disclosure of Personal Information</h1>
+  <p>We do not sell, rent, or trade your personal information to third parties. We will only disclose your personal information in the following circumstances:</p>
+
+  <h2>8.1 Third-Party Service Providers</h2>
+  <p>We share personal information with the third-party service providers listed in Section 5.4, strictly for the purpose of operating the App. Each provider is contractually required to handle your data in accordance with applicable privacy laws.</p>
+
+  <h2>8.2 Legal Requirements</h2>
+  <p>We may disclose personal information if required by Australian law, a court or tribunal order, or a lawful request from a government authority.</p>
+
+  <h2>8.3 Safety and Protection</h2>
+  <p>We may disclose personal information where we reasonably believe it is necessary to prevent or lessen a serious threat to the life, health, or safety of an individual, or to public health or safety.</p>
+
+  <h2>8.4 Business Transfers</h2>
+  <p>If Xcusus is involved in a merger, acquisition, or sale of assets, your personal information may be transferred as part of that transaction. We will notify you of any such transfer and any changes to this privacy policy.</p>
+
+  <h2>8.5 Direct Marketing</h2>
+  <p>We do not use your personal information for direct marketing without your explicit consent. If you opt in to receive marketing communications, you can opt out at any time by using the unsubscribe link in any marketing email or by contacting us at gheehoseaa@gmail.com.</p>
+
+  <h2>8.6 Aggregated and De-Identified Data</h2>
+  <p>We may use and share aggregated, de-identified data that cannot be used to identify you. This data may be used for product improvement, research, or reporting purposes.</p>
+
+  <h1 id="s9">9. Overseas Disclosure of Personal Information</h1>
+  <p>Xcusus discloses personal information to recipients located outside Australia as part of operating the App. In accordance with Australian Privacy Principle 8, we take reasonable steps to ensure overseas recipients handle your information consistently with the APPs.</p>
+  <table>
+    <thead>
+      <tr><th>Country</th><th>Recipient</th><th>Purpose</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>United States</td><td>Anthropic, PBC</td><td>AI Coach processing via the Claude API.</td></tr>
+      <tr><td>United States</td><td>Google LLC (Firebase)</td><td>Authentication, cloud database, analytics, and crash reporting.</td></tr>
+      <tr><td>United States</td><td>Apple Inc.</td><td>Subscription management and push notifications.</td></tr>
+    </tbody>
+  </table>
+  <p>Each overseas recipient is subject to contractual obligations regarding data protection. We will update this policy if we begin transferring data to additional countries.</p>
+
+  <h1 id="s10">10. Your Rights</h1>
+  <p>Under the Privacy Act 1988 and the Australian Privacy Principles, you have the following rights regarding your personal information:</p>
+
+  <h2>10.1 Access</h2>
+  <p>You have the right to request access to the personal information we hold about you. We will respond to your request within 30 days. In most cases, there is no charge for accessing your information.</p>
+
+  <h2>10.2 Correction</h2>
+  <p>If you believe the personal information we hold about you is inaccurate, incomplete, or out of date, you can request that we correct it. You can update most of your information directly through the App, or by contacting us.</p>
+
+  <h2>10.3 Anonymity and Pseudonymity</h2>
+  <p>Under Australian Privacy Principle 2, you have the right to interact with us anonymously or using a pseudonym where practicable. However, certain features of the App require an account and personal information to function.</p>
+
+  <h2>10.4 Complaints</h2>
+  <p>If you believe we have breached the Australian Privacy Principles, you can lodge a complaint with us at gheehoseaa@gmail.com. We will acknowledge your complaint within 5 business days and respond with a resolution within 30 days.</p>
+  <p>If you are not satisfied with our response, you can lodge a complaint with the Office of the Australian Information Commissioner (OAIC):</p>
+  <div class="info-card">
+    <p><strong>Website:</strong> <a href="https://www.oaic.gov.au">www.oaic.gov.au</a></p>
+    <p><strong>Phone:</strong> 1300 363 992</p>
+    <p><strong>Email:</strong> enquiries@oaic.gov.au</p>
+  </div>
+
+  <h2>10.5 Data Export</h2>
+  <p>You can request a copy of your personal data in a portable format by contacting us at gheehoseaa@gmail.com. We will provide your data within 30 days of receiving your request.</p>
+
+  <h1 id="s11">11. Children's Privacy</h1>
+  <p>Xcusus is designed for users aged 18 and over. We do not knowingly collect personal information from anyone under the age of 18.</p>
+  <p>In compliance with the Online Safety Act 2021 and the Online Safety Amendment (Social Media Minimum Age) Act 2024, we do not create content targeted at users under 16. If we become aware that we have collected personal information from a person under 18, we will take steps to delete that information as soon as practicable.</p>
+  <p>If you are a parent or guardian and believe your child has provided us with personal information, please contact us at gheehoseaa@gmail.com.</p>
+
+  <h1 id="s12">12. Cookies and Tracking Technologies</h1>
+  <p>The Xcusus mobile app does not use browser cookies. However, we use the following technologies:</p>
+  <ul>
+    <li><strong>Firebase Analytics SDK</strong> — collects de-identified usage data to help us understand how the App is used and improve performance.</li>
+    <li><strong>Push notification tokens</strong> — device-specific identifiers used to deliver reminders and alerts.</li>
+    <li><strong>Local device storage</strong> — the App stores preferences and cached data locally on your device to improve performance.</li>
+  </ul>
+  <p>If we launch a website in the future, we will update this policy to describe any cookies or tracking pixels used on that website.</p>
+
+  <h1 id="s13">13. Changes to This Policy</h1>
+  <p>We may update this Privacy Policy from time to time to reflect changes to our practices, legal requirements, or the App's features. When we make material changes, we will:</p>
+  <ul>
+    <li>Update the "Last Updated" date at the top of this policy.</li>
+    <li>Notify you through the App or by email if the changes are significant.</li>
+    <li>Post the updated policy on our website and within the App.</li>
+  </ul>
+  <p>Your continued use of the App after any changes take effect constitutes your acceptance of the updated policy.</p>
+
+  <h1 id="s14">14. Your Acceptance of These Terms</h1>
+  <p>By creating an account and using the Xcusus App, you signify your acceptance of this Privacy Policy. If you do not agree with this policy, please do not use the App.</p>
+  <p>For premium features that involve AI processing (such as the AI Coach and evening reflections), the App will present an additional in-app consent notice explaining that your conversation data will be sent to Anthropic's servers in the United States. You must accept this notice before using these features.</p>
+
+  <h1 id="s15">15. Definitions</h1>
+  <table>
+    <thead>
+      <tr><th>Term</th><th>Definition</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Personal information</td><td>Information or an opinion about an identified individual, or an individual who is reasonably identifiable, as defined in the Privacy Act 1988 (Cth).</td></tr>
+      <tr><td>Sensitive information</td><td>A subset of personal information that includes health data, biometric data, racial or ethnic origin, political opinions, religious beliefs, sexual orientation, and criminal records, as defined in the Privacy Act 1988 (Cth).</td></tr>
+      <tr><td>APP</td><td>Australian Privacy Principle, as set out in Schedule 1 of the Privacy Act 1988 (Cth).</td></tr>
+      <tr><td>The App</td><td>The Xcusus mobile application, available on iOS.</td></tr>
+      <tr><td>AI Coach</td><td>The artificial intelligence coaching feature powered by Anthropic's Claude API, available to premium subscribers.</td></tr>
+      <tr><td>De-identified data</td><td>Data that has been processed so that it can no longer be used to identify a specific individual.</td></tr>
+      <tr><td>Third-party service provider</td><td>An external company or service that processes personal information on our behalf to support the operation of the App.</td></tr>
+    </tbody>
+  </table>
+
+  <h1 id="s16">16. Bibliography</h1>
+  <p><em>Privacy Act 1988</em> (Cth). <a href="https://www.legislation.gov.au/Series/C2004A03712">https://www.legislation.gov.au/Series/C2004A03712</a></p>
+  <p><em>Privacy and Other Legislation Amendment Act 2024</em> (Cth).</p>
+  <p><em>Online Safety Act 2021</em> (Cth). <a href="https://www.legislation.gov.au/Series/C2021A00076">https://www.legislation.gov.au/Series/C2021A00076</a></p>
+  <p><em>Online Safety Amendment (Social Media Minimum Age) Act 2024</em> (Cth). <a href="https://www.legislation.gov.au/Series/C2024A00151">https://www.legislation.gov.au/Series/C2024A00151</a></p>
+  <p><em>Spam Act 2003</em> (Cth). <a href="https://www.legislation.gov.au/Series/C2004A01214">https://www.legislation.gov.au/Series/C2004A01214</a></p>
+  <p><em>Competition and Consumer Act 2010</em> (Cth). <a href="https://www.legislation.gov.au/Series/C2004A00109">https://www.legislation.gov.au/Series/C2004A00109</a></p>
+  <p>Office of the Australian Information Commissioner. (2025). <em>Australian Privacy Principles Guidelines</em>. <a href="https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines">https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines</a></p>
+  <p>Anthropic, PBC. (n.d.). <em>Privacy Policy</em>. <a href="https://www.anthropic.com/privacy">https://www.anthropic.com/privacy</a></p>
+
+  <div class="footer">
+    <p>This document was last updated on 2 April 2026.</p>
+    <p><span class="accent">George Hosea</span> trading as <span class="accent">Xcusus</span> &nbsp;|&nbsp; ABN: 53 875 443 457 &nbsp;|&nbsp; gheehoseaa@gmail.com</p>
+  </div>
+
+</div>
+</body>
+</html>
